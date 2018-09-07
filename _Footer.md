@@ -1,4 +1,4 @@
-Introduction# 
+Introduction
 
 
 Salesmen are annoyed by spending their time in folding clothes .in addition to most of the cloth folding machine in market are either for 
